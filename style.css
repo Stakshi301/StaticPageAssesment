@@ -1,0 +1,49 @@
+
+.navbar{
+    background-color: white;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 50px;
+}
+
+.image{
+    height: 50px;
+    width: 200px;
+}
+
+.items{
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 18px;
+}
+
+.links{
+    
+    color: black;
+    text-decoration: none;
+}
+
+.list{
+    list-style-type:none;
+}
+
+.Quote-button{
+    font-size: 16px;
+    background-color: #FF2D55;
+    border: 1px solid #FF2D55;
+    box-shadow: 0 0 5px #FF2D55, 0 0 1px #FF2D55, 0 0 1px #FF2D55;
+    color:white;
+    border-radius: 100px;
+    padding: 10px 20px;
+}
+
+
+
+.main{
+    background: linear-gradient(90deg, #FF2D55 0%, #FF6A00 100%);
+}
